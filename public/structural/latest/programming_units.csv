@@ -460,11 +460,13 @@ E1CEG,E1CEG,CEG,Eólica terrestre
 E1VENTU,E1VENTU,CEG,Eólica terrestre
 EABARA,EABARA,EGED,Eólica terrestre
 EABILI,EABILI,CEG,Eólica terrestre
+EABUELA,PABUELA,TOTGA,Eólica terrestre
 EACCIT,EACCIT,EGLE,Eólica terrestre
 EACIBER,EACIBER,WMARK,Eólica terrestre
 EACROA1,EACROA1,NEXU,Eólica terrestre
 EACROA2,EACROA2,NEXU,Eólica terrestre
 EADRAG,EADRAG,EGED,Eólica terrestre
+EAECRCP,EAECRCP,EAECR,
 EAGON2,EAGON2,CEG,Eólica terrestre
 EALBC01,EALBC01,EALB,Comercializadores mercado libre
 EALENTI,PE ALENTIS,EBLCO,Eólica terrestre
@@ -488,7 +490,6 @@ EALP9,EALP9,HISPE,Eólica terrestre
 EALTIPL,PE ALTIPLA,PEALT,Eólica terrestre
 EAM0C01,EAM0C01,EAM01,Comercializadores mercado libre
 EAMC01,ANT MAD,AMADR,Comercializadores mercado libre
-EAMV02,GRAFENO,AMADR,Solar fotovoltaica
 EANTONI,PE SANTONI,EBLCO,Eólica terrestre
 EARNO,EARNO,EGLE,Eólica terrestre
 EARTIG,EARTIG,REPSB,Eólica terrestre
@@ -513,26 +514,26 @@ EBROF,EBROF,GNRA,Hidráulica UGH
 EBRUJUL,EBRUJUL,HC G,Eólica terrestre
 EBRULL,EBRULL,EGLE,Eólica terrestre
 EBSISG,EBSISG,EGED,Eólica terrestre
-EBURGE,EBURGE,BURGE,Eólica terrestre
+EBUGESA,EBUGESA,NEXU,Eólica terrestre
 ECABELL,PE CABELLO,EBLCO,Eólica terrestre
 ECACOND,PE CCONDE,EBLCO,Eólica terrestre
 ECALZAD,PE CALZADA,EBLCO,Eólica terrestre
+ECANDO,ECANDO,CEG,Eólica terrestre
 ECANTE,ECANTE,EGLE,Eólica terrestre
 ECARCLN,ECARCLN,NEXU,Eólica terrestre
-ECARRA2,ECARRA2,NEXU,Eólica terrestre
-ECARRAI,ECARRAI,NEXU,Eólica terrestre
+ECARR1,ECARR1,CEG,Eólica terrestre
+ECARR2,ECARR2,CEG,Eólica terrestre
 ECARRER,ECARRER,CEG,Eólica terrestre
 ECARRG,ECARRG,EGLE,Eólica terrestre
 ECASAR,ECASAR,CEG,Eólica terrestre
 ECASTI,ECASTI,EGLE,Eólica terrestre
 ECATC01,ECATC01,ELCAT,Comercializadores mercado libre
-ECATER,ECATER,EGLE,Eólica terrestre
 ECAZC01,ECADZ-COMP,ECADZ,Comercializadores mercado libre
 ECEC01,ECE,ECE,Comercializadores mercado libre
 ECEGRG,ECEREG,EGED,Eólica terrestre
 ECENDER,CENER,WMARK,Eólica terrestre
-ECERAD2,ECERAD2,NEXU,Eólica terrestre
-ECERADI,ECERADI,NEXU,Eólica terrestre
+ECERR1,ECERR1,CEG,Eólica terrestre
+ECERR2,ECERR2,CEG,Eólica terrestre
 ECERRA,ECERRA,EGLE,Eólica terrestre
 ECERRA2,ECERRA2,REPSB,Eólica terrestre
 ECERRAG,ECERRAG,REPSB,Eólica terrestre
@@ -552,9 +553,11 @@ ECOFREN,ECOFREN,IGNIS,Eólica terrestre
 ECOL,PECMORO,IGNIS,Eólica terrestre
 ECOLC01,UPECOLE01,ECOLE,Comercializadores mercado libre
 ECOLIVA,PE COLIVA,EBLCO,Eólica terrestre
+ECOLMEN,Colmenar2,TOTGA,Eólica terrestre
 ECOMES,ECOMES,EGLE,Eólica terrestre
 ECOMLIC,ECOMLIC,NEXU,Eólica terrestre
-ECONJUR,ECONJUR,NEXU,Eólica terrestre
+ECONEJO,ECONEJO,CEG,Eólica terrestre
+ECONJ,ECONJ,CEG,Eólica terrestre
 ECOR,PEVCORB,IGNIS,Eólica terrestre
 ECORTG,CORTIJO,HISPE,Eólica terrestre
 ECOSJAR,PECOSCOJAR,NEXU,Eólica terrestre
@@ -567,7 +570,6 @@ ECT3,ESCAT3,REPSB,Ciclo Combinado
 ECURRAG,ECURRAG,EGED,Eólica terrestre
 ECYLEO,ECYLEO,EGLE,Eólica terrestre
 ECYRREX,ECYRREX,ENDG,Consumo de Servicios Auxiliares
-EDALOBA,EDALOBA,NEXU,Eólica terrestre
 EDENCA,EDENCA,EGLE,Eólica terrestre
 EDEPON,EDEPON,EGLE,Eólica terrestre
 EDEREN,EDEREN,EGLE,Eólica terrestre
@@ -623,6 +625,8 @@ EESBGG,EESBGG,EGLE,Eólica terrestre
 EETAHUN,PE TAHUNA,EBLCO,Eólica terrestre
 EEVOLD,EEVOLD,WMARK,Eólica terrestre
 EEWING,EEWING,EGLE,Eólica terrestre
+EEWROND,EEWROND,ELAWG,Eólica terrestre
+EEXXICP,EEXXICP,EEXXI,
 EEZORRE,PE ZORRERA,EBLCO,Eólica terrestre
 EFACINA,EFACINA,NEXU,Eólica terrestre
 EFALA,FALAMO,IGNIS,Eólica terrestre
@@ -681,10 +685,8 @@ EGREEN2,EGREEN2,EGED,Híbrida renovable
 EGREEN3,EGREEN3,EGED,Eólica terrestre
 EGREEN5,EGREEN5,EGED,Eólica terrestre
 EGST146,EGST146,GESTE,Eólica terrestre
-EGST147,EGST147,GESTE,Eólica terrestre
 EGST174,EGST174,GESTE,Eólica terrestre
 EGST175,EGST175,GESTE,Eólica terrestre
-EGST228,EGST228,GESTE,Eólica terrestre
 EGST237,EGST237,GESTE,Eólica terrestre
 EGST238,EGST238,GESTE,Eólica terrestre
 EGST239,EGST239,GESTE,Eólica terrestre
@@ -695,8 +697,6 @@ EGST257,EGST257,GESTE,Eólica terrestre
 EGST258,EGST258,GESTE,Eólica terrestre
 EGST259,EGST259,GESTE,Eólica terrestre
 EGST260,EGST260,GESTE,Eólica terrestre
-EGST300,EGST300,GESTE,Eólica terrestre
-EGST301,EGST301,GESTE,Eólica terrestre
 EGST324,EGST324,GESTE,Eólica terrestre
 EGST327,EGST327,GESTE,Eólica terrestre
 EGUPC01,ES-EGSGEUP,EGSGE,Comercializadores mercado libre
@@ -718,12 +718,14 @@ EIBGEVA,EIBGEVA,IBGES,Eólica terrestre
 EINTC01,EI15 PEN,INSOL,Comercializadores mercado libre
 EINVER,EINVER,EGLE,Eólica terrestre
 EIRIXO,EIRIXO,EGLE,Eólica terrestre
+EISLVEG,Islet Vega,TOTGA,Eólica terrestre
 EJANCOL,EJANCOL,NEXU,Eólica terrestre
 EJANDAP,EJANDAP,NEXU,Eólica terrestre
 EJANDSU,EJANDSU,NEXU,Eólica terrestre
 EJAUFIL,EJAUFIL,EBLCO,Eólica terrestre
 EKHIC01,EKHINEO,EKHIN,Comercializadores mercado libre
 ELALC01,ALGIMIA,ELALG,Comercializadores mercado libre
+ELAPLAT,ELAPLAT,CEG,Eólica terrestre
 ELASMAJ,ELASMAJ,WMARK,Eólica terrestre
 ELAVC01,ELAVC01,ELAVE,Comercializadores mercado libre
 ELBEC01,ELBEN_UP,ELBEN,Comercializadores mercado libre
@@ -774,9 +776,11 @@ EMORPER,EMORPER,REPP,Gas Natural Cogeneración
 EMORRA,EMORRA,EGLE,Eólica terrestre
 EMOSTAZ,EMOSTAZ,NEXU,Eólica terrestre
 EMRIBGE,EMRIBGE,IBGES,Eólica terrestre
+EMSEI,EMSEI,CEG,Eólica terrestre
 EMTORR,EMTORR,EGLE,Eólica terrestre
 EMTOURD,EMTOURDO,NEXU,Eólica terrestre
-EMUELA,EMUELA,NEXU,Eólica terrestre
+EMUDELA,MuelaSanta,TOTGA,Eólica terrestre
+EMUENOR,EMUENOR,CEG,Eólica terrestre
 ENABAR,ENABAR,AME,Energía residual
 ENARC01,ENARC01,ENARA,Comercializadores mercado libre
 ENAVA,ELANAVA,NEXU,Eólica terrestre
@@ -812,6 +816,7 @@ ENFDC01,ENFDC01,ENUFR,Consumos directos en mercado
 ENHEC01,ENHEA,ENHEA,Comercializadores mercado libre
 ENMEC01,EDM,ENMED,Comercializadores mercado libre
 ENMEV01,ENMEV01,ENMED,Hidráulica no UGH
+ENOGUER,PE Noguera,TOTGA,Eólica terrestre
 ENOUTA,ENOUTA,NEXU,Eólica terrestre
 ENPEC01,ENERPLUS,ENPEN,Comercializadores mercado libre
 ENPHC01,ENTECOP,ENPHA,Consumos directos en mercado
@@ -872,7 +877,6 @@ EPI,PI,REPSB,Eólica terrestre
 EPIBCUR,EPIBCUR,IBCUR,Eólica terrestre
 EPILC01,EPILA,EPILA,Consumos directos en mercado
 EPLASEN,EPLASEN,CEG,Eólica terrestre
-EPLATA,EPLATA,NEXU,Eólica terrestre
 EPLEN1,PLEN1,HISPE,Eólica terrestre
 EPLOMAS,ELPLOMAS,NEXU,Eólica terrestre
 EPMULTI,EPMULTI,CEG,Eólica terrestre
@@ -892,7 +896,7 @@ EPUEYO,EPUEYO,EGLE,Eólica terrestre
 EQUAC01,EQUAC01,EQUAN,Comercializadores mercado libre
 ERALTA,ERALTA,EGLE,Eólica terrestre
 ERANCHO,ERANCHO,NEXU,Eólica terrestre
-EREDON,EREDON,NEXU,Eólica terrestre
+EREDOND,EREDOND,CEG,Eólica terrestre
 EREGPE1,EREGPE1,ENDG,Eólica terrestre
 EREGPEM,EREGPEM,ENDG,Eólica terrestre
 EREGPES,EREGPES,ENDG,Eólica terrestre
@@ -904,7 +908,6 @@ ERIANSA,ERIANSA,EBLCO,Eólica terrestre
 EROBRE,EROBRE,ACENH,Eólica terrestre
 EROCH,ROCHA,REPSB,Eólica terrestre
 EROME,EROME,REPSB,Eólica terrestre
-ERONDA,ERONDA,WMARK,Eólica terrestre
 EROUCP3,EROUTE,EROUT,Exportación Francia
 EROUVP3,EROUT,EROUT,Importación Francia
 ERPCC01,UP COMPRA,ENEDJ,Comercializadores mercado libre
@@ -921,7 +924,7 @@ ES-HCAB,UP HCABB,GEMSL,Hidráulica no UGH
 ES-RCAB,UP RCABB,GEMSL,Biogás
 ES-SROC,UPROCI2,IGNIS,Solar fotovoltaica
 ESANCHO,PESANCHOA,NEXU,Eólica terrestre
-ESARDON,ESARDON,NEXU,Eólica terrestre
+ESARD,ESARD,CEG,Eólica terrestre
 ESAV,PESAVILA,IGNIS,Eólica terrestre
 ESBUC01,ESBUS,ESBUS,Consumos directos en mercado
 ESC6,ESC IBER 6,IBGT,Ciclo Combinado
@@ -933,16 +936,17 @@ ESCCC2X,ESCCC2X,CARTA,Consumo de Servicios Auxiliares
 ESCCC3,ESC GDF 3,CARTA,Ciclo Combinado
 ESCCC3X,ESCCC3X,CARTA,Consumo de Servicios Auxiliares
 ESCU4,ESC4,IGNIS,Solar fotovoltaica
-ESDCAND,ESDCAND,NEXU,Eólica terrestre
 ESDOC01,ESDOMO,ESDOM,Comercializadores mercado libre
 ESEG,SEGURA,REPSB,Eólica terrestre
 ESEGC01,UP_SEGE,SOCIN,Comercializadores mercado libre
-ESEIXO,ESEIXO,NEXU,Eólica terrestre
 ESEOUR,ESEOUR,EGLE,Eólica terrestre
 ESERC01,ESERO COM,ESERO,Comercializadores mercado libre
+ESERON1,PE Seron I,TOTGA,Eólica terrestre
+ESERON2,Seron II,TOTGA,Eólica terrestre
 ESHAC01,HANWHA,ESHAN,Comercializadores mercado libre
 ESIERAR,SIERRA,HISPE,Eólica terrestre
 ESLA,ESLA,LMER,Gas Natural Cogeneración
+ESLOBA,ESLOBA,CEG,Eólica terrestre
 ESOLANS,PE SOLANS,EBLCO,Eólica terrestre
 ESOMERS,ESOMERS,EGLE,Eólica terrestre
 ESQUI,ESQUILEO,RENSP,Eólica terrestre
@@ -952,10 +956,11 @@ ESTEVE,ESTEVE,LMER,Gas Natural Cogeneración
 ESTVNTO,ESTVNTO,NEXU,Eólica terrestre
 ETBLRES,ETBLRES,NEXU,Eólica terrestre
 ETEJONE,ETEJONE,NEXU,Eólica terrestre
+ETIJOLA,PE Tijola,TOTGA,Eólica terrestre
 ETMA,PETMADRINA,IGNIS,Eólica terrestre
 ETNEC01,ETNER,ETNER,Comercializadores mercado libre
 ETO1,ETO1,BARER,Hidráulica UGH
-ETRIGO,ETRIGO,NEXU,Eólica terrestre
+ETRIG,ETRIG,CEG,Eólica terrestre
 ETSOC01,ETSOC01,ETSOL,Comercializadores mercado libre
 EUCDR01,EUCDR01,WMARK,Consumos directos en mercado
 EUEUZA,EUEUZA,EGLE,Eólica terrestre
@@ -965,17 +970,20 @@ EUNION,EUNION,REPSB,Eólica terrestre
 EUNTAL,EUNTAL,EGLE,Eólica terrestre
 EUNZUE,EUNZUE,EGLE,Eólica terrestre
 EUW3VIL,EUW3VIL,CEG,Eólica terrestre
+EVALCAR,Valcaire,TOTGA,Eólica terrestre
 EVALDET,EVALDET,CEG,Eólica terrestre
 EVALDLU,EVALDLU,CEG,Eólica terrestre
 EVALLE,PE VALLE,EBLCO,Eólica terrestre
 EVAR,PEARCS,IGNIS,Eólica terrestre
-EVDCONE,EVDCONE,NEXU,Eólica terrestre
 EVDERRO,EVDERRO,NEXU,Eólica terrestre
 EVDMOG,EVDMOG,EGED,Eólica terrestre
 EVECIA,EVECIA,EGLE,Eólica terrestre
 EVESTA,EVESTA,EGLE,Eólica terrestre
 EVIENG,EVIENG,REPSB,Eólica terrestre
 EVILLAN,EVILLAN,EGED,Eólica terrestre
+EVISC01,EVISC01,EVISO,Comercializadores mercado libre
+EVIUDO1,PE Viudo I,TOTGA,Eólica terrestre
+EVIUDO2,PE Viudo 2,TOTGA,Eólica terrestre
 EVIVC01,UP E_VIVA,EVIVA,Comercializadores mercado libre
 EVIVV01,EVIVV01,EVIVA,Solar fotovoltaica
 EVMER01,EVMER01,CENTE,Comercializadores mercado libre
@@ -1027,6 +1035,7 @@ FALARCO,FALARCO,NEXU,Solar fotovoltaica
 FALBESA,FALBESA,NEXU,Solar fotovoltaica
 FALBET1,FALBET1,NEXU,Solar fotovoltaica
 FALBET2,ALBETA 2,NEXU,Solar fotovoltaica
+FALCARD,Villanueva,TOTGA,Solar fotovoltaica
 FALCNCH,FALCNCH,NEXU,Solar fotovoltaica
 FALCNOR,ALCNOR,GESTE,Solar fotovoltaica
 FALCNRA,FCNERA,GESTE,Solar fotovoltaica
@@ -1089,6 +1098,7 @@ FARGASL,PE_ARGASOL,EBLCO,Solar fotovoltaica
 FARI111,FARI111,SOLRC,Solar fotovoltaica
 FAROBO,FAROBO,NEXU,Solar fotovoltaica
 FARPAL,FARPAL,NEXU,Solar fotovoltaica
+FARSOSY,FARSOSY,NEXU,Solar fotovoltaica
 FASETYM,PE_ASETYM,EBLCO,Solar fotovoltaica
 FASSENE,FASSENE,NEXU,Solar fotovoltaica
 FASSEST,FASSEST,NEXU,Solar fotovoltaica
@@ -1165,6 +1175,7 @@ FCABZLA,FCABZLA,NEXU,Solar fotovoltaica
 FCACRE1,FCACRE1,NEXU,Solar fotovoltaica
 FCACRE2,FCACRE2,NEXU,Solar fotovoltaica
 FCADIMA,FCADIMA,NEXU,Solar fotovoltaica
+FCALASP,FCALASP,TOTGA,Solar fotovoltaica
 FCALCAL,FCALCAL,NEXU,Solar fotovoltaica
 FCALERA,CALERA,GESTE,Solar fotovoltaica
 FCALIG,FCALIG,NEXU,Solar fotovoltaica
@@ -1316,7 +1327,6 @@ FESPARR,FESPARR,ENDG,Solar fotovoltaica
 FESTACN,FESTACN,NEXU,Solar fotovoltaica
 FETXUKO,FETXUKO,NEXU,Solar fotovoltaica
 FFALAMO,FFALAMO,NEXU,Solar fotovoltaica
-FFALBI2,FFALBI2,SERVC,Solar fotovoltaica
 FFATFW,FFATFW,GNRA,Solar fotovoltaica
 FFCYEES,FFCYE,CYE,Solar fotovoltaica
 FFEDE,FFEDE,NEXU,Solar fotovoltaica
@@ -1326,6 +1336,7 @@ FFERNAN,FFERNAN,NEXU,Solar fotovoltaica
 FFFGASN,FFFGASN,GNCO,Solar fotovoltaica
 FFGAC,FFGAC,GAC,Solar fotovoltaica
 FFGASN,FFGASN,GNCO,Solar fotovoltaica
+FFGASNU,FFGASNU,GNCO,Solar fotovoltaica
 FFIBGES,FFIBGES,IBGES,Solar fotovoltaica
 FFINID,FFINID,EGLE,Solar fotovoltaica
 FFIRSTW,FIRST WAVE,EBLCO,Solar fotovoltaica
@@ -1337,7 +1348,6 @@ FFUNDI,FFUNDI,EGLE,Solar fotovoltaica
 FFV124,FFV124,EGLE,Solar fotovoltaica
 FFV154,FFV154,EGLE,Solar fotovoltaica
 FFV155,FFV155,EGLE,Solar fotovoltaica
-FFVUIXO,FFVUIXO,SERVC,Solar fotovoltaica
 FFWMARK,FFWMARK,WMARK,Solar fotovoltaica
 FFYECL1,FFYECL1,NEXU,Solar fotovoltaica
 FFYECL2,FFYECL2,NEXU,Solar fotovoltaica
@@ -1516,7 +1526,11 @@ FGST339,FGST339,GESTE,Solar fotovoltaica
 FGST340,FGST340,GESTE,Solar fotovoltaica
 FGST341,FGST341,GESTE,Solar fotovoltaica
 FGST342,FGST342,GESTE,Solar fotovoltaica
+FGST343,FGST343,GESTE,Solar fotovoltaica
+FGST344,FGST344,GESTE,Solar fotovoltaica
+FGST345,FGST345,GESTE,Solar fotovoltaica
 FGUADCZ,FGUADCZ,NEXU,Solar fotovoltaica
+FGUADRN,FGUADRN,TOTGA,Solar fotovoltaica
 FGUILLE,SFGUILLENA,HISPE,Solar fotovoltaica
 FGUTERA,FGUTERA,NEXU,Solar fotovoltaica
 FGZMAN,FGZMAN,CEG,Solar fotovoltaica
@@ -1567,6 +1581,7 @@ FKAPPG,KAPPAG,REPSB,Solar fotovoltaica
 FKELLY,FKELLY,EGLE,Solar fotovoltaica
 FKGAC,GACFOTOV3,GAC,Solar fotovoltaica
 FLAISLA,FLAISLA,NEXU,Solar fotovoltaica
+FLAMBDA,FLAMBDA,NEXU,Solar fotovoltaica
 FLAMC01,FLAMC01,FLAMA,Consumos directos en mercado
 FLANDET,FLANDET,AIREL,Solar fotovoltaica
 FLARRAL,LARRAL,NEXU,Solar fotovoltaica
@@ -1649,6 +1664,7 @@ FOBAGLS,FOBAGLS,NEXU,Solar fotovoltaica
 FOGAC,FOGAC,GAC,Solar fotovoltaica
 FOITURA,FOITURA,NEXU,Solar fotovoltaica
 FOLIVA,FOLIVA,NEXU,Solar fotovoltaica
+FOLIVA2,OlivarS,TOTGA,Solar fotovoltaica
 FOLIVR2,FOLIVR2,NEXU,Solar fotovoltaica
 FOLIVR3,FOLIVR3,NEXU,Solar fotovoltaica
 FOLIVR4,FOLIVR4,NEXU,Solar fotovoltaica
@@ -1666,6 +1682,7 @@ FPALGUL,FPALGUL,SOLRC,Solar fotovoltaica
 FPALMAR,FPALMAR,NEXU,Solar fotovoltaica
 FPALMRA,FPALMRA,NEXU,Solar fotovoltaica
 FPALO,FPALO,CEG,Solar fotovoltaica
+FPALOLL,FPALOLL,TOTGA,Solar fotovoltaica
 FPARADA,PARADAS,EBLCO,Solar fotovoltaica
 FPARCAS,FPARCAS,NEXU,Solar fotovoltaica
 FPARED3,FPARED3,NEXU,Solar fotovoltaica
@@ -1720,6 +1737,7 @@ FQIJOT3,FQIJOT3,NEXU,Solar fotovoltaica
 FQIJOTE,FQUIJOTE,NEXU,Solar fotovoltaica
 FQUEMA2,ES-QUEMAD2,WMARK,Solar fotovoltaica
 FQUIRAN,FQUIRAN,NEXU,Solar fotovoltaica
+FRAFENO,FRAFENO,NEXU,Solar fotovoltaica
 FRANC01,FRANC01,FRANK,Comercializadores mercado libre
 FRBDLAG,RIBADELAGO,NEXU,Solar fotovoltaica
 FRCERIA,FRCERIA,NEXU,Solar fotovoltaica
@@ -1736,6 +1754,7 @@ FRIGAL2,FRIGAL2,NEXU,Solar fotovoltaica
 FRINCO,FRINCO,CEG,Solar fotovoltaica
 FRIXRAB,FRIXRAB,GNRA,Solar fotovoltaica
 FROCINA,FROCINA,ENDG,Solar fotovoltaica
+FRODASU,FRODASU,NEXU,Solar fotovoltaica
 FRODEO,FRODEO,NEXU,Solar fotovoltaica
 FRODRI,FRODRI,CEG,Solar fotovoltaica
 FROTEL,FROTEL,EGLE,Solar fotovoltaica
@@ -1796,8 +1815,6 @@ FSONDAA,FSONDAA,NEXU,Solar fotovoltaica
 FSOVAL,FSOVAL,EGLE,Solar fotovoltaica
 FSPARRA,FSPARRA,GNRA,Solar fotovoltaica
 FSPELYO,FSPELYO,NEXU,Solar fotovoltaica
-FSPV10,FSPV10,EGLE,Solar fotovoltaica
-FSPV3,FSPV3,EGLE,Solar fotovoltaica
 FSRRANA,FSRRANA,NEXU,Solar fotovoltaica
 FSTATON,FSTATON,NEXU,Solar fotovoltaica
 FSTOMAS,FSTOMAS,NEXU,Solar fotovoltaica
@@ -1805,6 +1822,7 @@ FSUNO1,FSUNO1,CEG,Solar fotovoltaica
 FSUNO2,FSUNO2,CEG,Solar fotovoltaica
 FSUNRIS,FSUNRIS,NEXU,Solar fotovoltaica
 FT10150,FT10150,SOLRC,Solar fotovoltaica
+FTABILA,FTABILA,NEXU,Solar fotovoltaica
 FTABRNS,TABRNAS,GESTE,Solar fotovoltaica
 FTALAR1,FTALAR1,NEXU,Solar fotovoltaica
 FTALAR2,FTALAR2,NEXU,Solar fotovoltaica
@@ -1918,7 +1936,6 @@ FVITEC2,FVITEC2,VITEC,Solar fotovoltaica
 FVITEC3,FVITEC3,VITEC,Solar fotovoltaica
 FVITIGU,VITIGUDINA,EBLCO,Solar fotovoltaica
 FVIVAL,VVL,GESTE,Solar fotovoltaica
-FVJADRA,FVJADRA,WMARK,Solar fotovoltaica
 FVLAUEI,FVLAUEI,LAUEI,Solar fotovoltaica
 FVLNEVA,VLLNA,GESTE,Solar fotovoltaica
 FVLOREN,FVLOREN,GNRA,Solar fotovoltaica
@@ -2053,13 +2070,6 @@ GALPS78,ALMARAZ,GALP,Solar fotovoltaica
 GALPS79,TOLEDO,GALP,Solar fotovoltaica
 GALPS80,AHIN,GALP,Solar fotovoltaica
 GALPS81,CBLANCA,GALP,Solar térmica
-GALPS82,ABUELA,GALP,Eólica terrestre
-GALPS83,COLMENAR,GALP,Eólica terrestre
-GALPS84,NOGUERA,GALP,Eólica terrestre
-GALPS85,VEGAS,GALP,Eólica terrestre
-GALPS86,SERON1,GALP,Eólica terrestre
-GALPS87,SERON2,GALP,Eólica terrestre
-GALPS88,TIJOLA,GALP,Eólica terrestre
 GALPS89,CERROBLANC,GALP,Eólica terrestre
 GALPS90,PEMAJALES,GALP,Eólica terrestre
 GALPS91,PETORVISCA,GALP,Eólica terrestre
@@ -2103,6 +2113,7 @@ GALPT37,TARAZONA,GALP,Eólica terrestre
 GALPT38,ALCANIZ,GALP,Solar fotovoltaica
 GALPT39,ORION,GALP,Solar fotovoltaica
 GALPT41,GALPT41,GALP,Eólica terrestre
+GALPT42,GALPT42,GALP,Eólica terrestre
 GALPT44,GALPT44,GALP,Eólica terrestre
 GALPT47,GALPT47,GALP,Eólica terrestre
 GAMBC01,GAMBASTAR,GAMB,Consumos directos en mercado
@@ -2187,6 +2198,7 @@ GNSEC01,GNSE,GNSE,Comercializadores mercado libre
 GNSER01,GNSER01,GNSE,Comercializadores mercado libre
 GNSUC01,GNSUC01,GNSUR,Comercializadores último recurso
 GNSUCEB,GNSUCEB,GNSUR,Enlace Baleares
+GNSURCP,GNSURCP,GNSUR,
 GOENC01,GODAY ENER,GOENC,Comercializadores mercado libre
 GOICCX1,GOICCX1,GOIEN,Porfolio
 GOICVX1,GOICVX1,GOIEN,Porfolio
@@ -2280,6 +2292,7 @@ HCGSCS3,HCGSCS3,HC G,Eólica terrestre
 HCGSCSA,HCGSCSA,HC G,Eólica terrestre
 HCGSIH2,HCGSIH2,HC G,Eólica terrestre
 HCGSIHA,HCGSIHA,HC G,Eólica terrestre
+HCGSIPD,HCGSIPD,HC G,Eólica terrestre
 HCHI,HC-HIDRAUL,HC G,Hidráulica UGH
 HCHI2,HCHI2,HC G,Hidráulica no UGH
 HCHZAMU,HCHZAMU,GNRA,Hidráulica no UGH
@@ -2298,24 +2311,24 @@ HDUEROK,HDUEROK,CEG,Hidráulica no UGH
 HDXT01,UPHDXT01,DUFER,Hidráulica UGH
 HDXT02,UPHDXT02,DUFER,Hidráulica no UGH
 HDXT03,UPHDXT03,DUFER,Hidráulica no UGH
-HEALTOG,HEALTOG,EGED,Hidráulica no UGH
 HECEC01,HECEC01,HECEN,Comercializadores mercado libre
 HEEARG,HEEARG,CEG,Hidráulica no UGH
-HEGEDGS,LA SARRA,EGED,Hidráulica no UGH
 HEGILLO,HEGILLO,CEG,Hidráulica no UGH
 HEGPE,HEGPE,ENDG,Hidráulica no UGH
 HEGPE3,HEGPE3,ENDG,Hidráulica no UGH
 HELEC01,UP01 HELIO,HELEC,Comercializadores mercado libre
 HELIC01,HELIOS PEN,HELEI,Comercializadores mercado libre
-HENANSA,HENANSA,EGED,Hidráulica no UGH
 HENGAG,HENGAG,EGLE,Hidráulica no UGH
 HENREU,HENREU,EGLE,Hidráulica no UGH
 HERRE3,HERRE3,ELEIA,Solar fotovoltaica
 HESDIG,HESDIG,EGLE,Hidráulica no UGH
-HESEGR2,HESEGR2,EGED,Hidráulica no UGH
-HESEGRE,HESEGRE,EGED,Hidráulica no UGH
-HESERRA,18W0000000,EGED,Hidráulica no UGH
 HEUGI,HEUGI,CEG,Hidráulica no UGH
+HEWALTG,HEWALTG,ELAWG,Hidráulica no UGH
+HEWGEDG,HEWGEDG,ELAWG,Hidráulica no UGH
+HEWNANS,HEWNANS,ELAWG,Hidráulica no UGH
+HEWSEG2,HEWSEG2,ELAWG,Hidráulica no UGH
+HEWSEGR,HEWSEGR,ELAWG,Hidráulica no UGH
+HEWSERR,HEWSERR,ELAWG,Hidráulica no UGH
 HFASIE,HID RE 05,ASIE,Hidráulica no UGH
 HFCEREG,HFCEREG,EGLE,Híbrida renovable
 HFDETIC,HFDETIC,DETIC,Hidráulica no UGH
@@ -2469,10 +2482,10 @@ HYDETIC,HYDETIC,DETIC,Hidráulica no UGH
 HYDRC01,HYDRC01,HYDRO,Comercializadores mercado libre
 HYDRO1,CH_PETITES,EPYM,Hidráulica no UGH
 HYDRO2,CH_GRANS,EPYM,Hidráulica no UGH
-HYECATA,HYECATA,EGED,Hidráulica no UGH
 HYEEXXI,HYEEXXI,EEXXI,Hidráulica no UGH
 HYEFG,HYEFG,EFG,Hidráulica no UGH
 HYEGLE,HYEGLE,EGLE,Hidráulica no UGH
+HYELWN,HYELWN,ELAWG,Hidráulica no UGH
 HYEONUR,HYEONUR,EONUR,Hidráulica no UGH
 HYFEN,MINIHIDRAU,FEN,Hidráulica no UGH
 HYGESTE,HYGESTE,GESTE,Hidráulica no UGH
@@ -2502,6 +2515,7 @@ HYWMARK,HYWMARK,WMARK,Hidráulica no UGH
 HZORIT,HZORIT,EGLE,Hidráulica no UGH
 IBCUC01,IBCUC01,IBCUR,Comercializadores último recurso
 IBCUCEB,IBCUCEB,IBCUR,Enlace Baleares
+IBCURCP,IBCURCP,IBCUR,
 IBDSC01,UPIBERDESA,IBERD,Comercializadores mercado libre
 IBEGC05,IBEGC MAR,IBEG,Exportación Marruecos
 IBEGCP3,IBEGCP3,IBEG,Exportación Francia
@@ -2559,6 +2573,7 @@ ISMPVX1,ISMPVX1,ISMSL,Porfolio
 ISMSC01,ISMCOM,ISMSL,Comercializadores mercado libre
 ISMSR01,SRADISM,ISMSL,Comercializadores mercado libre
 ISYDC01,UPC ISYDE,ISYDE,Comercializadores mercado libre
+JABALIS,JABALIS,NETRA,Solar fotovoltaica
 JMFEC01,JMFEC01,JMFEN,Comercializadores mercado libre
 JOINC01,ENERJOIN,JOIN,Consumos directos en mercado
 JOSEC01,JOSEC01,JOSEP,Comercializadores mercado libre
@@ -3468,6 +3483,7 @@ TSTENBA,TSTENBA,EGLE,Gas Natural Cogeneración
 TTABLER,TTABLER,WMARK,Derivados del petróleo ó carbón
 TTARBA,TTARBA,GEMSL,Residuos varios
 TTBAYPO,TTBAYPO,DETIC,Gas Natural Cogeneración
+TTEAGRP,TTEAGRP,TOTGA,Solar fotovoltaica
 TTECGA,TTECGA,EGLE,Gas Natural Cogeneración
 TTECQU,TTECQU,IGNIS,Gas Natural Cogeneración
 TTFANOI,TFANOIA,NEXU,Gas Natural Cogeneración
@@ -3594,7 +3610,7 @@ UPBARR,UP BARRAN,IGNIS,Solar fotovoltaica
 UPBAYWA,ALHENDIN 2,IGNIS,Solar fotovoltaica
 UPBEL3,BELINCHON3,IGNIS,Solar fotovoltaica
 UPBELII,BELINCHON2,IGNIS,Solar fotovoltaica
-UPBELOR,BELORADO,IGNIS,Derivados del petróleo ó carbón
+UPBELOR,BELORADO,EGLE,Derivados del petróleo ó carbón
 UPBERRO,UP BERROCA,IGNIS,Solar fotovoltaica
 UPBLAN,UPBLAN,GNRA,Solar fotovoltaica
 UPBOMB,UPBOMBARDA,IGNIS,Solar fotovoltaica
@@ -3604,7 +3620,7 @@ UPBON4,UPBON4,GNRA,Solar fotovoltaica
 UPBONPR,UPBONPR,BNPRU,Comercializadores mercado libre
 UPBRAZA,UP BRAZATO,IGNIS,Solar fotovoltaica
 UPBRAZO,BRAZOINVES,IGNIS,Solar fotovoltaica
-UPBRILE,BRILEN,IGNIS,Gas Natural Cogeneración
+UPBRILE,BRILEN,EGLE,Gas Natural Cogeneración
 UPBUS,UPBUS,GNRA,Eólica terrestre
 UPCABEZ,UP CABEZO,IGNIS,Eólica terrestre
 UPCALA,UPCALA,GNRA,Solar fotovoltaica
@@ -3640,7 +3656,7 @@ UPCTE,UPCTE,GNRA,Solar fotovoltaica
 UPCUCO,UF EL CUCO,IGNIS,Solar fotovoltaica
 UPCUE,UPCUE,GNRA,Solar fotovoltaica
 UPDAR,UPDAR,GNRA,Solar fotovoltaica
-UPDEHE,UP DEHESA,IGNIS,Solar térmica
+UPDEHE,UP DEHESA,RENOV,Solar térmica
 UPDEMF,UPDEMF,GNRA,Solar fotovoltaica
 UPDOH,UPDOH,GNRA,Solar fotovoltaica
 UPDROS,UPDROS,GNRA,Solar fotovoltaica
@@ -3674,7 +3690,7 @@ UPETR,UPETR,GNRA,Solar fotovoltaica
 UPFCENT,UPFCENT,ENDG,Solar fotovoltaica
 UPFED,UPFED,GNRA,Solar fotovoltaica
 UPFLOR,UPFLOR,GNRA,Solar fotovoltaica
-UPFLORI,REN SAMCA,IGNIS,Solar térmica
+UPFLORI,REN SAMCA,RENOV,Solar térmica
 UPFON,UPFON,GNRA,Solar fotovoltaica
 UPFORT,UPFORT,GNRA,Solar fotovoltaica
 UPFRAHI,UPFRAHI,GNRA,Solar fotovoltaica
@@ -3710,8 +3726,7 @@ UPHOY,UPHOY,GNRA,Solar fotovoltaica
 UPIER1,UPIER1,GNRA,Solar fotovoltaica
 UPIER2,UPIER2,GNRA,Solar fotovoltaica
 UPIZNI,UPIZNI,GNRA,Solar fotovoltaica
-UPJAB,UPJAB,GNRA,Solar fotovoltaica
-UPJALON,UP JALON,IGNIS,Eólica terrestre
+UPJALON,UP JALON,JALON,Eólica terrestre
 UPJENAR,UP JENARIZ,IGNIS,Eólica terrestre
 UPJER,UPJER,GNRA,Solar fotovoltaica
 UPJERE,UPJEREZ20,IGNIS,Solar fotovoltaica
@@ -3740,8 +3755,9 @@ UPLUZ5,LA LUZ V,IGNIS,Solar fotovoltaica
 UPLUZ6,LA LUZ VI,IGNIS,Solar fotovoltaica
 UPLUZ7,LALUZVII,IGNIS,Solar fotovoltaica
 UPLUZ8,ALTER ENER,IGNIS,Solar fotovoltaica
+UPLVE,UPLVE,GNRA,Solar fotovoltaica
 UPMACHO,UP MACHOS,IGNIS,Solar fotovoltaica
-UPMADER,MADERUELO,IGNIS,Derivados del petróleo ó carbón
+UPMADER,MADERUELO,EGLE,Derivados del petróleo ó carbón
 UPMAJAS,LAS MAJAS,IGNIS,Eólica terrestre
 UPMALAB,MALABRIGO,IGNIS,Solar fotovoltaica
 UPMAMB,UPMAMBAR,IGNIS,Solar fotovoltaica
@@ -3753,8 +3769,8 @@ UPMESF,UPMESF,GNRA,Solar fotovoltaica
 UPMIRA,UPMIRAVETE,IGNIS,Eólica terrestre
 UPMOC,UPMOC,GNRA,Solar fotovoltaica
 UPMONC,MONCA,GNRA,Solar fotovoltaica
-UPMONCA,UP MONCAYO,IGNIS,Eólica terrestre
-UPMONEG,UP MONEGRO,IGNIS,Solar fotovoltaica
+UPMONCA,UP MONCAYO,MONCA,Eólica terrestre
+UPMONEG,UP MONEGRO,MONEG,Solar fotovoltaica
 UPMRA,UPMRA,GNRA,Eólica terrestre
 UPMUD1,UPMUD1,GNRA,Solar fotovoltaica
 UPMUD2,UPMUD2,GNRA,Solar fotovoltaica
@@ -3880,6 +3896,8 @@ UPWM273,CORRANUEVO,WMARK,Eólica terrestre
 UPWM274,FVZON,WMARK,Solar fotovoltaica
 UPWM275,UPWM275,WMARK,Solar fotovoltaica
 UPWM276,UPWM276,WMARK,Solar fotovoltaica
+UPWM278,UPWM278,WMARK,Solar fotovoltaica
+UPWM279,UPWM279,WMARK,Solar fotovoltaica
 UPXENC,UPXENC,GNRA,Almacenamiento
 UPXENV,UPXENV,GNRA,Almacenamiento
 UPYARTE,EL YARTE,IGNIS,Solar fotovoltaica
