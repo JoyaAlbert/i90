@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:26:55.064351+01:00",
+  "generated_at": "2026-12-04T07:14:17.796513+01:00",
   "sources": {
     "programming_units": {
       "url": "https://www.esios.ree.es/es/unidades-de-programacion",
@@ -114,11 +114,11 @@
       "url": "https://www.grupoomi.eu/sites/default/files/dados/listados/LISTA_UNIDADES.PDF",
       "status": 200,
       "content_type": "application/pdf",
-      "bytes": 518237,
-      "rows": 4217,
-      "unique_unit_codes": 4208,
-      "rows_with_legal_entity": 4217,
-      "rows_with_technology": 4197
+      "bytes": 518123,
+      "rows": 4218,
+      "unique_unit_codes": 4209,
+      "rows_with_legal_entity": 4218,
+      "rows_with_technology": 4198
     }
   },
   "warnings": [],

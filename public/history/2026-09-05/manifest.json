@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-04T07:14:13.651484+01:00",
+  "today_madrid": "2026-12-04",
+  "target_data_date": "2026-09-05",
+  "selected_data_date": "2026-09-05",
+  "backtrack_days": 0,
+  "archive_id": 34,
+  "archive_name": "I90DIA",
+  "download": {
+    "initial_status": 200,
+    "redirected": false,
+    "final_url": "https://api.esios.ree.es/archives/34/download?date_type=datos&end_date=2026-09-05T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-05T00%3A00%3A00%2B00%3A00",
+    "content_type": "zip"
+  },
+  "metadata": {
+    "name": "I90DIA",
+    "description": "Información de detalle por Unidad de Programación (I90DIA)",
+    "updated_at": "2015-01-29 09:20:49.0",
+    "id": 34,
+    "horizon": "D",
+    "archive_type": "zip",
+    "download": {
+      "name": "I90DIA",
+      "url": "/archives/34/download?date_type=datos&end_date=2026-09-05T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-05T00%3A00%3A00%2B00%3A00"
+    },
+    "date": {
+      "date_type": "datos",
+      "start_date": "2026-09-05 00:00:00.000+0200",
+      "end_date": "2026-09-05 23:59:59.000+0200"
+    },
+    "date_times": [
+      "2026-09-05"
+    ],
+    "publication_date": [
+      "2026-12-04"
+    ],
+    "taxonomy_terms": [
+      {
+        "id_taxonomy_term": 155,
+        "name": "Generación y consumo",
+        "vocabulary_id": 20
+      },
+      {
+        "id_taxonomy_term": 156,
+        "name": "Mercados y precios",
+        "vocabulary_id": 20
+      },
+      {
+        "id_taxonomy_term": 165,
+        "name": "Descargas",
+        "vocabulary_id": 21
+      },
+      {
+        "id_taxonomy_term": 168,
+        "name": "General",
+        "vocabulary_id": 22
+      }
+    ],
+    "vocabularies": [
+      {
+        "id_vocabulary": 20,
+        "name": "Universo"
+      },
+      {
+        "id_vocabulary": 21,
+        "name": "Temática"
+      },
+      {
+        "id_vocabulary": 22,
+        "name": "Área"
+      }
+    ]
+  },
+  "sha256_download": "43d16e4faf1c8147e827ce23fd4d94b84b581aee771539b3877c03e76b17e071",
+  "csv": {
+    "encoding": "latin-1",
+    "separator": ";",
+    "rows": 5993,
+    "columns": [
+      "Unnamed: 0",
+      "Unnamed: 1",
+      "Unnamed: 2",
+      "Unnamed: 3",
+      "Unnamed: 4",
+      "Dia",
+      "05-Septiembre-2026",
+      "05-Septiembre-2026.1",
+      "05-Septiembre-2026.2",
+      "05-Septiembre-2026.3",
+      "05-Septiembre-2026.4",
+      "05-Septiembre-2026.5",
+      "05-Septiembre-2026.6",
+      "05-Septiembre-2026.7",
+      "05-Septiembre-2026.8",
+      "05-Septiembre-2026.9",
+      "05-Septiembre-2026.10",
+      "05-Septiembre-2026.11",
+      "05-Septiembre-2026.12",
+      "05-Septiembre-2026.13",
+      "05-Septiembre-2026.14",
+      "05-Septiembre-2026.15",
+      "05-Septiembre-2026.16",
+      "05-Septiembre-2026.17",
+      "05-Septiembre-2026.18",
+      "05-Septiembre-2026.19",
+      "05-Septiembre-2026.20",
+      "05-Septiembre-2026.21",
+      "05-Septiembre-2026.22",
+      "05-Septiembre-2026.23",
+      "05-Septiembre-2026.24",
+      "05-Septiembre-2026.25",
+      "05-Septiembre-2026.26",
+      "05-Septiembre-2026.27",
+      "05-Septiembre-2026.28",
+      "05-Septiembre-2026.29",
+      "05-Septiembre-2026.30",
+      "05-Septiembre-2026.31",
+      "05-Septiembre-2026.32",
+      "05-Septiembre-2026.33",
+      "05-Septiembre-2026.34",
+      "05-Septiembre-2026.35",
+      "05-Septiembre-2026.36",
+      "05-Septiembre-2026.37",
+      "05-Septiembre-2026.38",
+      "05-Septiembre-2026.39",
+      "05-Septiembre-2026.40",
+      "05-Septiembre-2026.41",
+      "05-Septiembre-2026.42",
+      "05-Septiembre-2026.43",
+      "05-Septiembre-2026.44",
+      "05-Septiembre-2026.45",
+      "05-Septiembre-2026.46",
+      "05-Septiembre-2026.47",
+      "05-Septiembre-2026.48",
+      "05-Septiembre-2026.49",
+      "05-Septiembre-2026.50",
+      "05-Septiembre-2026.51",
+      "05-Septiembre-2026.52",
+      "05-Septiembre-2026.53",
+      "05-Septiembre-2026.54",
+      "05-Septiembre-2026.55",
+      "05-Septiembre-2026.56",
+      "05-Septiembre-2026.57",
+      "05-Septiembre-2026.58",
+      "05-Septiembre-2026.59",
+      "05-Septiembre-2026.60",
+      "05-Septiembre-2026.61",
+      "05-Septiembre-2026.62",
+      "05-Septiembre-2026.63",
+      "05-Septiembre-2026.64",
+      "05-Septiembre-2026.65",
+      "05-Septiembre-2026.66",
+      "05-Septiembre-2026.67",
+      "05-Septiembre-2026.68",
+      "05-Septiembre-2026.69",
+      "05-Septiembre-2026.70",
+      "05-Septiembre-2026.71",
+      "05-Septiembre-2026.72",
+      "05-Septiembre-2026.73",
+      "05-Septiembre-2026.74",
+      "05-Septiembre-2026.75",
+      "05-Septiembre-2026.76",
+      "05-Septiembre-2026.77",
+      "05-Septiembre-2026.78",
+      "05-Septiembre-2026.79",
+      "05-Septiembre-2026.80",
+      "05-Septiembre-2026.81",
+      "05-Septiembre-2026.82",
+      "05-Septiembre-2026.83",
+      "05-Septiembre-2026.84",
+      "05-Septiembre-2026.85",
+      "05-Septiembre-2026.86",
+      "05-Septiembre-2026.87",
+      "05-Septiembre-2026.88",
+      "05-Septiembre-2026.89",
+      "05-Septiembre-2026.90",
+      "05-Septiembre-2026.91",
+      "05-Septiembre-2026.92",
+      "05-Septiembre-2026.93",
+      "05-Septiembre-2026.94",
+      "05-Septiembre-2026.95"
+    ]
+  },
+  "acquisition_errors_before_success": []
+}
