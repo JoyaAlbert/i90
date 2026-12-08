@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T18:25:16.656508+01:00",
-  "today_madrid": "2026-12-07",
-  "target_data_date": "2026-09-08",
-  "selected_data_date": "2026-09-08",
+  "generated_at": "2026-12-08T18:00:36.960696+01:00",
+  "today_madrid": "2026-12-08",
+  "target_data_date": "2026-09-09",
+  "selected_data_date": "2026-09-09",
   "backtrack_days": 0,
   "archive_id": 34,
   "archive_name": "I90DIA",
   "download": {
     "initial_status": 200,
     "redirected": false,
-    "final_url": "https://api.esios.ree.es/archives/34/download?date_type=datos&end_date=2026-09-08T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-08T00%3A00%3A00%2B00%3A00",
+    "final_url": "https://api.esios.ree.es/archives/34/download?date_type=datos&end_date=2026-09-09T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-09T00%3A00%3A00%2B00%3A00",
     "content_type": "zip"
   },
   "metadata": {
@@ -21,18 +21,18 @@
     "archive_type": "zip",
     "download": {
       "name": "I90DIA",
-      "url": "/archives/34/download?date_type=datos&end_date=2026-09-08T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-08T00%3A00%3A00%2B00%3A00"
+      "url": "/archives/34/download?date_type=datos&end_date=2026-09-09T23%3A59%3A59%2B00%3A00&locale=es&start_date=2026-09-09T00%3A00%3A00%2B00%3A00"
     },
     "date": {
       "date_type": "datos",
-      "start_date": "2026-09-08 00:00:00.000+0200",
-      "end_date": "2026-09-08 23:59:59.000+0200"
+      "start_date": "2026-09-09 00:00:00.000+0200",
+      "end_date": "2026-09-09 23:59:59.000+0200"
     },
     "date_times": [
-      "2026-09-08"
+      "2026-09-09"
     ],
     "publication_date": [
-      "2026-12-07"
+      "2026-12-08"
     ],
     "taxonomy_terms": [
       {
@@ -71,15 +71,16 @@
       }
     ]
   },
-  "sha256_download": "c0275f1b674f60805be5d4cb88a4e82db911fc1086ee47670a8a4a78b82de40e",
+  "sha256_download": "ef18b48f286405f5f92281e6589799b659cf5acc252538c357d207a490f9a09f",
   "csv": {
-    "encoding": "utf-8-sig",
+    "encoding": "latin-1",
     "separator": ";",
-    "rows": 40,
+    "rows": 580,
     "columns": [
       "Unnamed: 0",
       "Unnamed: 1",
       "Unnamed: 2",
+      "Unnamed: 3",
       "Indicadores",
       "MW",
       "MW.1",
