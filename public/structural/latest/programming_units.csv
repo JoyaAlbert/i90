@@ -2932,7 +2932,7 @@ RMU1,RMU1,BARER,Hidráulica UGH
 RNAVARA,RNAVARA,GNRA,Biogás
 RNSAC01,REGANOSA,GEMSL,Consumos directos en mercado
 ROFEC01,ROFEC01,ROFEN,Comercializadores mercado libre
-ROFENV1,ROFEICA,ROFEN,Derivados del petróleo ó carbón
+ROFENV1,ROFEICA,ROFEN,Gas Natural Cogeneración
 ROFENV2,ROFENV2,ROFEN,Gas Natural Cogeneración
 ROFENX,SS AUX,ROFEN,Consumo de Servicios Auxiliares
 ROLEIC,ROLEIC,EGLE,Biomasa
@@ -3745,6 +3745,7 @@ UPLLA,UPLLA,GNRA,Solar fotovoltaica
 UPLLAP,UPLLAP,GNRA,Solar fotovoltaica
 UPLLIC,UPLLIC,GNRA,Solar fotovoltaica
 UPLMP,UPLMP,GNRA,Eólica terrestre
+UPLORQ,UPLORQ,GNRA,Solar fotovoltaica
 UPLSU,UPLSU,GNRA,Solar fotovoltaica
 UPLUBIA,ALTOSLUBIA,IGNIS,Solar fotovoltaica
 UPLUZ1,LA LUZ I,IGNIS,Solar fotovoltaica
